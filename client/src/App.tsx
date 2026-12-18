@@ -96,6 +96,14 @@ function App() {
 
   return (
     <div className="w-full max-w-[430px] md:max-w-full mx-auto min-h-screen bg-[#FFFCF7] shadow-2xl md:shadow-none overflow-hidden relative flex flex-col">
+      {/* Maintenance notice banner in header */}
+      <div className="w-full bg-gradient-to-r from-[#B45309] via-[#E8760A] to-[#B45309] text-white text-center px-4 py-2 text-xs md:text-sm font-semibold tracking-wide z-50 shadow-sm">
+        ⚠️ Website is under maintenance. For instant room booking, please call{' '}
+        <a href="tel:+919078371094" className="underline font-bold hover:text-[#FFE5C0]">
+          +91 90783 71094
+        </a>
+      </div>
+
       {/* Offers banner at the very top */}
       <OffersBanner />
 
